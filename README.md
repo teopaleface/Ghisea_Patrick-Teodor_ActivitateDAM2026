@@ -9,7 +9,7 @@ Proiect Android în Java, cu interfețe XML Views. Fiecare modul este o aplicaț
 1. Deschide acest director în Android Studio și așteaptă sincronizarea Gradle.
 2. Selectează JDK 17 sau 21 pentru Gradle. Versiunea inclusă în unele ediții Android Studio poate fi prea nouă pentru Gradle 8.11.1.
 3. Instalează SDK Platform 35 și Build Tools 35.0.0, dacă IDE-ul le solicită.
-4. Selectează configurația dorită (`laborator23`, `laborator4`, `challenge02` … `challenge09`), alege emulatorul și apasă Run.
+4. Selectează configurația dorită (`laborator23`, `laborator4`, `challenge02` … `challenge11`), alege emulatorul și apasă Run.
 
 Din terminal, cu JDK 17 sau 21 și Android SDK configurate:
 
@@ -59,7 +59,7 @@ Prețul și durata trebuie să fie pozitive, iar denumirea este obligatorie. But
 
 ## Challenge-uri din laboratoarele cu slide-uri (Sava Iulian)
 
-Fiecare challenge este un modul separat, cu aplicația lui. În Android Studio se alege `challenge02` … `challenge09` din lista de configurații.
+Fiecare challenge este un modul separat, cu aplicația lui. În Android Studio se alege `challenge02` … `challenge11` din lista de configurații.
 
 Slide-ul 4 cere „obiectul primit” din listă. Nu am găsit o alocare pe nume, așa că am ales numărul 2, `Ceas`.
 
@@ -73,6 +73,7 @@ Slide-ul 4 cere „obiectul primit” din listă. Nu am găsit o alocare pe nume
 | `challenge06fragmente` | 06, Fragmente și navigație (varianta veche a laboratorului) | Navigation Drawer cu două opțiuni. Fragmentul 1 afișează Toast-ul „Ați scris: …”, trimite textul activității prin `setFragmentResult` și se închide, iar fragmentul 2 afișează textul primit prin argumente. | 27 |
 | `challenge07` | 07, Conexiuni la rețea | LinearLayout vertical cu TextView sus, buton și ImageView jos. Butonul descarcă un text și o imagine pe un thread de fundal (`ExecutorService`), iar rezultatul ajunge în interfață prin `Handler` pe thread-ul principal. | 23 |
 | `challenge09` | 09, Fișiere JSON | Clasa `Ceas` (marcă, preț, rezistent la apă, tip) cu constructor gol și getteri/setteri. Lista de ceasuri se descarcă în fundal din [`date/ceasuri.json`](date/ceasuri.json), se parsează cu `JSONArray` și se afișează într-un ListView, cu Toast pentru numărul de elemente. | 23 |
+| `challenge11` | 11, Stocare | Pornește de la `challenge06`. Un ceas nou se adaugă în fișierul intern `ceasuri.dat` (ObjectOutputStream, `Ceas` e și Serializable). După modificarea din click sau după ștergere, lista din fișier se rescrie, iar la pornire se citește din fișier. Activitatea Setări alege dimensiunea (SeekBar) și culoarea textului (RadioGroup) și le salvează în SharedPreferences; formularul de adăugare le aplică la fiecare deschidere. | 23 |
 
 În `challenge06fragmente`, activitatea deschide fragmentul 2 din `OnBackStackChangedListener`, după ce `popBackStack` a terminat. Dacă l-ar deschide direct din listenerul rezultatului, tranzacția ar porni înainte ca fragmentul 1 să fie scos din stivă.
 
@@ -82,7 +83,7 @@ Logcat pentru `challenge02`:
 tag:CicluViata level:VERBOSE
 ```
 
-Testare pe emulator Pixel 7, Android 15 / API 35, prin apăsări reale în aplicații: adăugarea și modificarea unui ceas în `challenge06`, descărcarea textului și a imaginii în `challenge07`, încărcarea celor 5 ceasuri din JSON în `challenge09`, mesajele, erorile la câmpuri goale, activarea butonului, obiectele returnate, data aleasă în DatePicker, ștergerea cu Da și Nu, păstrarea datelor la rotire și navigarea din meniu. Compilare și Lint reușite. Capturile sunt în `dovezi` (`c2-…` până la `c9-…`; `c6-…` sunt de la varianta cu fragmente, `c6adapter-…` de la Custom Adapter), iar logurile în `dovezi/c2-logcat.txt`. Valorile minSdk sunt declarate și verificate de Lint, dar aplicațiile au rulat doar pe API 35.
+Testare pe emulator Pixel 7, Android 15 / API 35, prin apăsări reale în aplicații: adăugarea și modificarea unui ceas în `challenge06`, descărcarea textului și a imaginii în `challenge07`, încărcarea celor 5 ceasuri din JSON în `challenge09`, păstrarea ceasului adăugat și a prețului modificat după repornirea aplicației și aplicarea setărilor de text în `challenge11`, mesajele, erorile la câmpuri goale, activarea butonului, obiectele returnate, data aleasă în DatePicker, ștergerea cu Da și Nu, păstrarea datelor la rotire și navigarea din meniu. Compilare și Lint reușite. Capturile sunt în `dovezi` (`c2-…` până la `c11-…`; `c6-…` sunt de la varianta cu fragmente, `c6adapter-…` de la Custom Adapter), iar logurile în `dovezi/c2-logcat.txt`. Valorile minSdk sunt declarate și verificate de Lint, dar aplicațiile au rulat doar pe API 35.
 
 ## Verificări efectuate
 
