@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_titlu">Laborator 3</string>
+    <string name="titlu_ecran">Trimite un mesaj</string>
+    <string name="hint_mesaj">Scrie mesajul</string>
+    <string name="confirm_text">Confirm textul</string>
+    <string name="afiseaza">Afișează</string>
+    <string name="eticheta_rezultat">Rezultat</string>
+    <string name="rezultat_initial">Încă nimic</string>
+    <string name="confirmare">Text actualizat</string>
+    <string name="eroare_gol">Câmpul nu poate fi gol</string>
+</resources>

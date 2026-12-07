@@ -1,0 +1,2 @@
+Laboratorul 7 - Conexiuni la retea si procesare asincrona.
+Acest text a fost descarcat de pe internet pe un thread de fundal, cu ExecutorService, apoi afisat in TextView prin Handler pe thread-ul principal.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titlu_main">Laborator 6</string>
+    <string name="navigation_drawer_open">Deschide meniul</string>
+    <string name="navigation_drawer_close">Închide meniul</string>
+    <string name="nav_scrie">Scrie un text</string>
+    <string name="nav_text">Textul primit</string>
+    <string name="hint_text">Scrie un text</string>
+    <string name="trimite">Trimite</string>
+    <string name="ati_scris">Ați scris: %1$s</string>
+    <string name="text_initial">Încă nu ai trimis un text. Deschide meniul și alege „Scrie un text”.</string>
+    <string name="eroare_text">Scrie ceva mai întâi</string>
+</resources>

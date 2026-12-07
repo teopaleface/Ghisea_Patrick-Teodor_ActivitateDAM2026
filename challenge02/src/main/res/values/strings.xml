@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titlu_1">Activitate 1</string>
+    <string name="titlu_2">Activitate 2</string>
+    <string name="titlu_3">Activitate 3</string>
+    <string name="mesaj_initial">Deschide activitatea 2</string>
+    <string name="mesaj_din_1">Salut din activitatea 1</string>
+    <string name="mesaj_din_2">Salut din activitatea 2</string>
+    <string name="hint_mesaj">Textul tău aici</string>
+    <string name="trimite">Trimite mesajul</string>
+    <string name="eroare_mesaj_gol">Scrie un mesaj</string>
+</resources>

@@ -2,14 +2,14 @@
 
 Ghisea Patrick-Teodor · grupa 1080
 
-Proiect Android în Java, cu interfețe XML Views și minimum SDK 24. Cele două module sunt aplicații separate în același proiect Gradle.
+Proiect Android în Java, cu interfețe XML Views. Fiecare modul este o aplicație separată în același proiect Gradle.
 
 ## Deschidere și rulare
 
 1. Deschide acest director în Android Studio și așteaptă sincronizarea Gradle.
 2. Selectează JDK 17 sau 21 pentru Gradle. Versiunea inclusă în unele ediții Android Studio poate fi prea nouă pentru Gradle 8.11.1.
 3. Instalează SDK Platform 35 și Build Tools 35.0.0, dacă IDE-ul le solicită.
-4. Selectează configurația `laborator23` sau `laborator4`, alege emulatorul și apasă Run.
+4. Selectează configurația dorită (`laborator23`, `laborator4`, `challenge02` … `challenge06`), alege emulatorul și apasă Run.
 
 Din terminal, cu JDK 17 sau 21 și Android SDK configurate:
 
@@ -56,6 +56,30 @@ Obiectul ales este `PachetFotografic`, o ofertă de servicii foto. Denumirea con
 Formularele includ TextView, EditText, Button, CheckBox, RadioButton, Spinner, RatingBar și Switch. `FormActivity` centralizează validarea și citirea controalelor. La salvare se construiește o instanță `PachetFotografic`; atributele ei sunt serializate într-un Bundle și returnate activității principale, care reconstruiește obiectul și îl afișează în TextView.
 
 Prețul și durata trebuie să fie pozitive, iar denumirea este obligatorie. Butonul Renunță revine fără a înlocui obiectul afișat. Datele sunt păstrate în memoria activității și prin starea salvată pentru recrearea ecranului; laboratorul nu cere o bază de date sau persistență după închiderea aplicației.
+
+## Challenge-uri din laboratoarele cu slide-uri (Sava Iulian)
+
+Fiecare challenge este un modul separat, cu aplicația lui. În Android Studio se alege `challenge02` … `challenge06` din lista de configurații.
+
+Slide-ul 4 cere „obiectul primit” din listă. Nu am găsit o alocare pe nume, așa că am ales numărul 2, `Ceas`.
+
+| Modul | Laborator | Ce face | minSdk |
+| --- | --- | --- | --- |
+| `challenge02` | 02, App Lifecycle | Loguri E/W/D/I/V în `onStart`, `onResume`, `onPause`, `onStop` (tag `CicluViata`). Activitatea 1 trimite un string activității 2 prin Intent, activitatea 3 întoarce un mesaj afișat în Toast. | 27 |
+| `challenge03` | 03, Views | Layout pe două coloane, cu ConstraintLayout și LinearLayout, texte în `strings.xml`. Butonul devine activ doar cu Switch-ul pornit. EditText gol primește eroare, altfel textul ajunge în TextView, cu Toast de confirmare. | 27 |
+| `challenge04` | 04, Obiecte | Clasa `Ceas` implementează Parcelable și are 7 atribute: String, int, boolean, enum, float, String și String[]. Formularul se deschide cu „Adaugă obiect”, iar obiectul revine prin Activity Result API și se afișează în TextView. | 24 |
+| `challenge05` | 05, View-uri complexe | `Ceas` primește data de expirare a garanției, aleasă din DatePicker. Obiectele intră într-un ListView prin `toString`. Click deschide o activitate de vizualizare, click lung cere confirmare și șterge. | 23 |
+| `challenge06` | 06, Fragmente și navigație | Navigation Drawer cu două opțiuni. Fragmentul 1 afișează Toast-ul „Ați scris: …”, trimite textul activității prin `setFragmentResult` și se închide, iar fragmentul 2 afișează textul primit prin argumente. | 27 |
+
+În `challenge06`, activitatea deschide fragmentul 2 din `OnBackStackChangedListener`, după ce `popBackStack` a terminat. Dacă l-ar deschide direct din listenerul rezultatului, tranzacția ar porni înainte ca fragmentul 1 să fie scos din stivă.
+
+Logcat pentru `challenge02`:
+
+```text
+tag:CicluViata level:VERBOSE
+```
+
+Testare pe emulator Pixel 7, Android 15 / API 35, prin apăsări reale în aplicații: mesajele, erorile la câmpuri goale, activarea butonului, obiectele returnate, data aleasă în DatePicker, ștergerea cu Da și Nu, păstrarea datelor la rotire și navigarea din meniu. Compilare și Lint reușite. Capturile sunt în `dovezi` (`c2-…` până la `c6-…`), iar logurile în `dovezi/c2-logcat.txt`. Valorile minSdk sunt declarate și verificate de Lint, dar aplicațiile au rulat doar pe API 35.
 
 ## Verificări efectuate
 

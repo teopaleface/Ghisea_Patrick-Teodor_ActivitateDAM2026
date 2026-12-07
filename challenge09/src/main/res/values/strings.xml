@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titlu_main">Ceasuri din JSON</string>
+    <string name="incarca">Încarcă ceasurile</string>
+    <string name="lista_goala">Apasă butonul ca să încarci ceasurile.</string>
+    <string name="se_incarca">Se încarcă…</string>
+    <string name="numar_incarcate">Au fost încărcate %d ceasuri</string>
+    <string name="eroare">Încărcarea nu a reușit: %s</string>
+    <string name="url_json" translatable="false">https://raw.githubusercontent.com/teopaleface/Ghisea_Patrick-Teodor_ActivitateDAM2026/main/date/ceasuri.json</string>
+</resources>

@@ -2,3 +2,4 @@ pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal()
 dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
 rootProject.name = 'ActivitateDAM2026'
 include ':laborator23', ':laborator4'
+include ':challenge02', ':challenge03', ':challenge04', ':challenge05', ':challenge06', ':challenge06fragmente', ':challenge07', ':challenge09'

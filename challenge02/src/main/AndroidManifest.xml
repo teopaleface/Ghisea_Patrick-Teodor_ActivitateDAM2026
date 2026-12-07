@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="DAM Challenge 2"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".MainActivity" android:label="@string/titlu_1" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".SecondActivity" android:label="@string/titlu_2" android:parentActivityName=".MainActivity" android:exported="false" />
+        <activity android:name=".ThirdActivity" android:label="@string/titlu_3" android:parentActivityName=".SecondActivity" android:exported="false" />
+    </application>
+
+</manifest>

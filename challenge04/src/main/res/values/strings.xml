@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titlu_main">Activitate principală</string>
+    <string name="titlu_add">Adăugare ceas</string>
+    <string name="niciun_ceas">Niciun ceas adăugat</string>
+    <string name="adauga_obiect">Adaugă obiect</string>
+    <string name="hint_marca">Marca</string>
+    <string name="hint_pret">Preț (lei)</string>
+    <string name="rezistent">Rezistent la apă</string>
+    <string name="eticheta_tip">Tip</string>
+    <string name="tip_analog">Analog</string>
+    <string name="tip_digital">Digital</string>
+    <string name="tip_smart">Smart</string>
+    <string name="eticheta_curea">Curea</string>
+    <string name="eticheta_functii">Funcții</string>
+    <string name="functie_cronometru">Cronometru</string>
+    <string name="functie_alarma">Alarmă</string>
+    <string name="functie_gps">GPS</string>
+    <string name="eticheta_evaluare">Evaluare</string>
+    <string name="salveaza">Salvează</string>
+    <string name="eroare_marca">Scrie marca</string>
+    <string name="eroare_pret">Prețul trebuie să fie un număr întreg pozitiv</string>
+    <string-array name="curele">
+        <item>Piele</item>
+        <item>Metal</item>
+        <item>Silicon</item>
+    </string-array>
+</resources>

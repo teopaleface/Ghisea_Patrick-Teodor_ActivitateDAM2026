@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titlu_main">Activitate principală</string>
+    <string name="titlu_add">Adăugare ceas</string>
+    <string name="titlu_modificare">Modificare ceas</string>
+    <string name="lista_goala">Niciun ceas în listă</string>
+    <string name="adauga_obiect">Adaugă obiect</string>
+    <string name="hint_marca">Marca</string>
+    <string name="hint_pret">Preț (lei)</string>
+    <string name="rezistent">Rezistent la apă</string>
+    <string name="eticheta_tip">Tip</string>
+    <string name="eticheta_data">Data de expirare a garanției</string>
+    <string name="salveaza">Salvează</string>
+    <string name="eroare_marca">Scrie marca</string>
+    <string name="eroare_pret">Prețul trebuie să fie un număr întreg pozitiv</string>
+    <string name="confirmare_stergere">Sigur vrei să ștergi ceasul?</string>
+    <string name="da">Da</string>
+    <string name="nu">Nu</string>
+    <string name="format_pret">%d lei</string>
+    <string name="format_garantie">Garanție până la %s</string>
+    <string name="rezistent_da">Rezistent la apă</string>
+    <string name="rezistent_nu">Nu e rezistent la apă</string>
+</resources>

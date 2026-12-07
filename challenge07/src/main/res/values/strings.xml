@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titlu_main">Descărcare din rețea</string>
+    <string name="text_initial">Apasă butonul ca să descarci textul și imaginea.</string>
+    <string name="descarca">Descarcă</string>
+    <string name="se_descarca">Se descarcă…</string>
+    <string name="eroare">Descărcarea nu a reușit: %s</string>
+    <string name="descriere_imagine">Imagine descărcată</string>
+    <string name="url_text" translatable="false">https://raw.githubusercontent.com/teopaleface/Ghisea_Patrick-Teodor_ActivitateDAM2026/main/date/text.txt</string>
+    <string name="url_imagine" translatable="false">https://picsum.photos/id/1011/800/500</string>
+</resources>

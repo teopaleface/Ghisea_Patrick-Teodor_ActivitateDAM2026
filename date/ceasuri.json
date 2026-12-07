@@ -1,0 +1,7 @@
+[
+  {"marca": "Casio", "pret": 350, "rezistentLaApa": true, "tip": "DIGITAL"},
+  {"marca": "Seiko", "pret": 1200, "rezistentLaApa": true, "tip": "ANALOG"},
+  {"marca": "Garmin", "pret": 1800, "rezistentLaApa": true, "tip": "SMART"},
+  {"marca": "Timex", "pret": 420, "rezistentLaApa": false, "tip": "ANALOG"},
+  {"marca": "Xiaomi", "pret": 250, "rezistentLaApa": false, "tip": "SMART"}
+]
